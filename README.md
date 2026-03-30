@@ -1,1 +1,1 @@
-# NSMB-MarioVsLugi
+# NSMB-MarioVsLuigi
